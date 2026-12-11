@@ -4,7 +4,7 @@
 
 Nairobi, Kenya · [ngumii.com](https://ngumii.com) · [LinkedIn](https://linkedin.com/in/paulngumii) · [paul@ngumii.com](mailto:paul@ngumii.com) · [Résumé](https://ngumii.com/resume)
 
-I've spent 14 years in software, 9 of them in telecom (ISP and VoIP). At **Jamii Telecommunications (Faiba)** I lead a team of 4 building the customer app, its API and the network automation for Faiba, a Kenyan fibre and mobile ISP. At **Lightup Networks** I build the tooling and AI-agent workflows that run a production VoIP network in Switzerland.
+I've spent 14 years in software, 9 of them in telecom (ISP and VoIP). At **Jamii Telecommunications (Faiba)** I lead a team of 5 building the customer app, its API and the network automation for Faiba, a Kenyan fibre and mobile ISP. At **Lightup Networks** I build the tooling and AI-agent workflows that run a production VoIP network in Switzerland.
 
 I work AI-first: coding agents do much of the building, and every production change still goes through a dry run and a human approval.
 
