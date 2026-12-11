@@ -4,7 +4,7 @@
 
 Nairobi, Kenya · [ngumii.com](https://ngumii.com) · [LinkedIn](https://linkedin.com/in/paulngumii) · [paul@ngumii.com](mailto:paul@ngumii.com) · [Résumé](https://ngumii.com/resume)
 
-I've spent 14 years in software, 9 of them in telecom (ISP and VoIP). At **Jamii Telecommunications (Faiba)** I lead a team of 4 building the customer app, its API and the network automation for about **300,000 subscribers**. At **Lightup Networks** I build the tooling and AI-agent workflows that run a production VoIP network in Switzerland.
+I've spent 14 years in software, 9 of them in telecom (ISP and VoIP). At **Jamii Telecommunications (Faiba)** I lead a team of 4 building the customer app, its API and the network automation for Faiba, a Kenyan fibre and mobile ISP. At **Lightup Networks** I build the tooling and AI-agent workflows that run a production VoIP network in Switzerland.
 
 I work AI-first: coding agents do much of the building, and every production change still goes through a dry run and a human approval.
 
@@ -13,8 +13,8 @@ Most of this work is in private repositories, so this page summarizes it.
 ## What I work on
 
 - **AI in operations:** I led the team that built an AI customer-support agent, which answers customers from live account data and the knowledge base. I've also turned VoIP operations runbooks into AI-agent workflows with dry-run and approval gates.
-- **Customer platforms:** one React Native app for 200,000+ customers, replacing separate Android and iOS apps, which cut duplicate work by about 50%. It ships 2–3 store releases a month. The Laravel API behind it handles payments (M-Pesa), billing and tax-compliant invoicing.
-- **Network access:** NaaS is one API for setting up and troubleshooting home routers and broadband logins for ~30,000 subscribers. It sits in front of GenieACS (TR-069) and FreeRADIUS and runs redundantly.
+- **Customer platforms:** one React Native app, replacing separate Android and iOS apps, which cut duplicate work by about 50%. It ships 2–3 store releases a month. The Laravel API behind it handles payments (M-Pesa), billing and tax-compliant invoicing.
+- **Network access:** NaaS is one API for setting up and troubleshooting customers' home routers and broadband logins. It sits in front of GenieACS (TR-069) and FreeRADIUS and runs redundantly.
 - **Fault automation:** fibre outage alarms from 100+ OLTs are matched to customers, ticketed and sent by SMS. Tickets close automatically once line checks confirm the fix.
 - **VoIP operations:** a toolkit for a 6-server Asterisk/Kamailio network. It previews, backs up and verifies every change, and covers number provisioning, routing, fraud blocking and call-quality diagnostics.
 
