@@ -18,6 +18,17 @@ Most of this work is in private repositories, so this page summarizes it.
 - **Fault automation:** fibre outage alarms from 100+ OLTs are matched to customers, ticketed and sent by SMS. Tickets close automatically once line checks confirm the fix.
 - **VoIP operations:** a toolkit for a 6-server Asterisk/Kamailio network. It previews, backs up and verifies every change, and covers number provisioning, routing, fraud blocking and call-quality diagnostics.
 
+## Side projects
+
+Things I build for myself, mostly with AI coding agents:
+
+- **[ngumii.com](https://ngumii.com):** my site (Astro, Vercel), with photography, writing and my résumé. It also hosts small installable web apps for habits and personal finance, fed by a macOS menu-bar app that imports bank and M-Pesa SMS.
+- **Garmin training MCP server:** a local MCP server (Python) with 12 tools. It lets AI assistants such as Claude and Codex read my training data, plan and schedule workouts, and send them to my watch. Login tokens stay on the machine and never pass through the AI.
+- **Home server:** a self-hosted Docker Compose stack of 24 services behind a Caddy reverse proxy. It runs home automation (Home Assistant), network-wide ad blocking (AdGuard Home), a media and audiobook library with automated syncing and disk-space clean-up, and system monitoring.
+- **Garmin watch faces:** Connect IQ (Monkey C) watch faces, plus an altitude widget that graphs the day's elevation.
+- **HDMI Viewer:** a low-latency Android app that shows a USB HDMI capture card full-screen, decoding frames in native code over libuvc.
+- **RSS Reader:** a browser extension for Chrome, Edge and Brave, with unread counts, previews and background refresh.
+
 ## Tech stack
 
 | Area | Tools |
