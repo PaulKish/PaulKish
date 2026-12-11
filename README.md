@@ -16,7 +16,7 @@ Most of this work is in private repositories, so this page summarizes it.
 - **Customer platforms:** one React Native app, replacing separate Android and iOS apps, which cut duplicate work by about 50%. It ships 2–3 store releases a month. The Laravel API behind it handles payments (M-Pesa), billing and tax-compliant invoicing.
 - **Network access:** NaaS is one API for setting up and troubleshooting customers' home routers and broadband logins. It sits in front of GenieACS (TR-069) and FreeRADIUS and runs redundantly.
 - **Fault automation:** fibre outage alarms from 100+ OLTs are matched to customers, ticketed and sent by SMS. Tickets close automatically once line checks confirm the fix.
-- **VoIP operations:** a toolkit for a 6-server Asterisk/Kamailio network. It previews, backs up and verifies every change, and covers number provisioning, routing, fraud blocking and call-quality diagnostics.
+- **VoIP operations:** a toolkit for a 17-server Asterisk/Kamailio network, including a 10-node call-termination cluster. It previews, backs up and verifies every change, and covers number provisioning, routing, fraud blocking and call-quality diagnostics.
 
 ## Side projects
 
