@@ -1,31 +1,33 @@
 # Paul Ngumii
 
-**Lead Software Engineer · Telecom platforms, network automation and full-stack products**
+**Lead Software Engineer · Telecom platforms, network automation and AI-assisted operations**
 
 Nairobi, Kenya · [ngumii.com](https://ngumii.com) · [LinkedIn](https://linkedin.com/in/paulngumii) · [paul@ngumii.com](mailto:paul@ngumii.com) · [Résumé](https://ngumii.com/resume)
 
-I've spent 14 years building software, 9 of them in telecom (ISP and VoIP). At **Jamii Telecommunications (Faiba)** I lead a team of 4 developers. We build the Faiba customer app, its API, and the network-access and automation platforms behind them, which serve about **300,000 subscribers**. At **Lightup Networks** I build the tooling that provisions and runs a production VoIP network.
+I've spent 14 years in software, 9 of them in telecom (ISP and VoIP). At **Jamii Telecommunications (Faiba)** I lead a team of 4 building the customer app, its API and the network automation for about **300,000 subscribers**. At **Lightup Networks** I build the tooling and AI-agent workflows that run a production VoIP network in Switzerland.
+
+I work AI-first: coding agents do much of the building, and every production change still goes through a dry run and a human approval.
 
 Most of this work is in private repositories, so this page summarizes it.
 
 ## What I work on
 
-- **Network access:** NaaS is one REST API in front of GenieACS (TR-069) and FreeRADIUS (AAA). It runs redundantly on a MongoDB replica set and MariaDB Galera, and it provisions devices according to their vendor (OUI).
-- **Fibre-fault automation:** OLT alarms (LOS, low Rx) are matched to customers in billing, ticketed in CRM and sent out by SMS. Tickets close automatically once SSH/SNMP power checks confirm the line is back. This works across three OLT model families.
-- **Customer platforms:** I merged the separate native Android and iOS apps into one React Native + Expo app, which cut duplicate mobile work by about 50%. Its release pipeline uses EAS, OTA updates, feature flags and forced updates. I also built the Laravel API behind it, which connects M-Pesa, Emerald billing, BSS/OCS and Sipwise.
-- **VoIP operations:** Asterisk and Kamailio configs are generated and deployed with a dry run first. The `lightup` CLI manages the fleet: backups, diffs, multi-server sync, test calls and usage reports. I also built a SIP/RTP packet-capture triage tool for call-quality issues.
-- **Internal tools:** JTL Hub, an HR, service desk and network operations platform built with Go services and a Next.js console. Also KRA eTIMS/ESD tax signing for billing documents.
+- **AI in operations:** I led the team that built an AI customer-support agent, which answers customers from live account data and the knowledge base. I've also turned VoIP operations runbooks into AI-agent workflows with dry-run and approval gates.
+- **Customer platforms:** one React Native app for 200,000+ customers, replacing separate Android and iOS apps, which cut duplicate work by about 50%. It ships 2–3 store releases a month. The Laravel API behind it handles payments (M-Pesa), billing and tax-compliant invoicing.
+- **Network access:** NaaS is one API for setting up and troubleshooting home routers and broadband logins for ~30,000 subscribers. It sits in front of GenieACS (TR-069) and FreeRADIUS and runs redundantly.
+- **Fault automation:** fibre outage alarms from 100+ OLTs are matched to customers, ticketed and sent by SMS. Tickets close automatically once line checks confirm the fix.
+- **VoIP operations:** a toolkit for a 6-server Asterisk/Kamailio network. It previews, backs up and verifies every change, and covers number provisioning, routing, fraud blocking and call-quality diagnostics.
 
 ## Tech stack
 
 | Area | Tools |
 |---|---|
-| Telecom | RADIUS (FreeRADIUS), TR-069/CWMP (GenieACS), GPON/OLT, SIP/RTP (Kamailio, Asterisk), Sipwise |
-| Backend | PHP (Laravel, Lumen), Go, Python, Bash, Node.js, REST, SOAP, OAuth2, queues and schedulers |
-| Frontend & mobile | TypeScript, React, Next.js, React Native, Expo/EAS, Tailwind CSS, NativeWind |
-| Data | MySQL, MariaDB Galera, PostgreSQL, MongoDB, SQL Server, SQLite, Redis, RabbitMQ |
-| Infrastructure | Docker, Nginx, Linux, Ansible, Git, Gitea Actions and GitHub Actions CI/CD |
-| Integrations | M-Pesa, Emerald billing, BSS/OCS, SAP, KRA eTIMS/ESD, CRM, SMS gateways |
+| AI & agents | Claude Code, Codex, MCP servers, OpenAI and Anthropic APIs (tool calling, knowledge-base search, streaming) |
+| Telecom | RADIUS (FreeRADIUS), TR-069 (GenieACS), GPON/OLT, SNMP, SIP/RTP (Kamailio, Asterisk) |
+| Backend | PHP (Laravel), Go, Python, Bash, Node.js, REST, SOAP, OAuth2 |
+| Frontend & mobile | TypeScript, React, Next.js, React Native, Expo |
+| Data | MySQL, MariaDB Galera, PostgreSQL, MongoDB, SQL Server, Redis, RabbitMQ |
+| Infrastructure | Docker, Linux, Ansible, CI/CD (Gitea and GitHub Actions) |
 
 ## Experience
 
@@ -37,10 +39,10 @@ Most of this work is in private repositories, so this page summarizes it.
 | Independent IT Consultant | [SimpleKraft](https://simplekraft.co.ke), Nairobi | May 2014 – Oct 2017 |
 | Software Developer | OpenWorld Ltd, Nairobi | Oct 2012 – May 2014 |
 
-**Education:** BSc Computer Technology, Jomo Kenyatta University of Agriculture and Technology (Second Class Honours, Upper Division), 2009 – 2012.
+**Education:** BSc Computer Technology, Jomo Kenyatta University of Agriculture and Technology (Second Class Honours, Upper Division).
 
 The full résumé is at [ngumii.com/resume](https://ngumii.com/resume).
 
 ## Get in touch
 
-I'm open to conversations about telecom software, network automation and platform engineering. Email [paul@ngumii.com](mailto:paul@ngumii.com) or find me on [LinkedIn](https://linkedin.com/in/paulngumii).
+I'm open to conversations about telecom software, network automation, AI in operations and platform engineering. Email [paul@ngumii.com](mailto:paul@ngumii.com) or find me on [LinkedIn](https://linkedin.com/in/paulngumii).
